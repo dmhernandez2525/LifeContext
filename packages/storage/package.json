@@ -10,7 +10,7 @@
   "dependencies": {
     "@lcc/types": "workspace:*",
     "@lcc/encryption": "workspace:*",
-    "dexie": "^4.0.0"
+    "dexie": "^4.3.0"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
